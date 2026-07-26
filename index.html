@@ -3,10 +3,273 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Barberia Adrian</title>
+    <title>LEGENDARY CUTS | Barbería de Autor & Estilos Únicos</title>
     <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome para íconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-<h1>Bienvenido a mi sitio Web</h1>
+
+    <!-- NAV BAR -->
+    <header class="navbar">
+        <div class="logo">
+            <span class="logo-gold">LEGENDARY</span><span class="logo-white">CUTS</span>
+            <div class="barber-pole-mini"></div>
+        </div>
+        
+        <input type="checkbox" id="nav-toggle" class="nav-toggle">
+        <label for="nav-toggle" class="nav-toggle-label">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+
+        <nav class="nav-menu">
+            <a href="#inicio" class="nav-link">Inicio</a>
+            <a href="#estilos" class="nav-link">Cortes & Estilos</a>
+            <a href="#experiencia" class="nav-link">Por Qué Elegirnos</a>
+            <a href="#faq" class="nav-link">Preguntas</a>
+            <a href="https://wa.me/521234567890?text=Hola,%20quiero%20reservar%20una%20cita%20en%20Legendary%20Cuts" target="_blank" class="btn-whatsapp-nav">
+                <i class="fab fa-whatsapp"></i> Reservar Cita
+            </a>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="inicio" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="badge-tag">ESTILO • PRECISIÓN • ACTITUD</div>
+            <h1 class="hero-title">
+                MÁS QUE UN CORTE,<br>
+                UNA <span class="text-gradient">DECLARACIÓN DE ESTILO</span>
+            </h1>
+            <p class="hero-subtitle">
+                Especialistas en degradados perfectos, perfilado de alta precisión y cortes de tendencia urbana y clásica. Encuentra la versión más afilada de ti mismo.
+            </p>
+            <div class="hero-buttons">
+                <a href="#estilos" class="btn-primary">Ver Catálogo de Cortes</a>
+                <a href="https://wa.me/521234567890?text=Hola!%20Me%20gustaría%20consultar%20disponibilidad%20para%20un%20corte" target="_blank" class="btn-whatsapp-hero">
+                    <i class="fab fa-whatsapp"></i> Agendar por WhatsApp
+                </a>
+            </div>
+        </div>
+
+        <!-- Elemento Animado: Barber Pole -->
+        <div class="hero-visual">
+            <div class="barber-pole-container">
+                <div class="barber-pole-cap top"></div>
+                <div class="barber-pole-glass">
+                    <div class="barber-pole-stripes"></div>
+                </div>
+                <div class="barber-pole-cap bottom"></div>
+                <div class="pole-glow"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BANNER DE ESTADÍSTICAS -->
+    <section class="stats-banner">
+        <div class="stat-item">
+            <div class="stat-number">+5,000</div>
+            <div class="stat-label">Cortes Realizados</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+            <div class="stat-number">100%</div>
+            <div class="stat-label">Técnica Afilada</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+            <div class="stat-number">4.9★</div>
+            <div class="stat-label">Calificación de Clientes</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+            <div class="stat-number">VIP</div>
+            <div class="stat-label">Atención Personalizada</div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN CATÁLOGO DE CORTES -->
+    <section id="estilos" class="styles-section">
+        <div class="section-header">
+            <span class="sub-title">NUESTROS SERVICIOS Y TENDENCIAS</span>
+            <h2 class="main-title">CATÁLOGO DE <span class="text-gradient">ESTILOS</span></h2>
+            <p class="section-desc">Selecciona tu estilo ideal y agenda directamente tu cita a través de WhatsApp con un solo clic.</p>
+        </div>
+
+        <div class="styles-grid">
+
+            <!-- TARJETA 1 -->
+            <div class="style-card">
+                <div class="card-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=600&q=80" alt="Skin Fade" class="card-img">
+                    <span class="style-badge">MÁS POPULAR</span>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Skin Fade / Mid Fade</h3>
+                    <p class="card-text">Degradado milimétrico a piel con transición impecable hacia la parte superior. Ideal para un look fresco y limpio.</p>
+                    <div class="card-details">
+                        <span class="detail-tag"><i class="far fa-clock"></i> 45 min</span>
+                        <span class="detail-tag"><i class="fas fa-check-circle"></i> Incluye marcado</span>
+                    </div>
+                    <a href="https://wa.me/521234567890?text=Hola,%20quiero%20reservar%20el%20corte:%20Skin%20Fade%20/%20Mid%20Fade" target="_blank" class="card-btn">
+                        <i class="fab fa-whatsapp"></i> Reservar Este Corte
+                    </a>
+                </div>
+            </div>
+
+            <!-- TARJETA 2 -->
+            <div class="style-card">
+                <div class="card-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=600&q=80" alt="Textured Crop" class="card-img">
+                    <span class="style-badge accent">URBANO</span>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Textured French Crop</h3>
+                    <p class="card-text">Flequillo corto con textura definida arriba y laterales desvanecidos. Muy fácil de peinar diariamente.</p>
+                    <div class="card-details">
+                        <span class="detail-tag"><i class="far fa-clock"></i> 40 min</span>
+                        <span class="detail-tag"><i class="fas fa-check-circle"></i> Texturizado VIP</span>
+                    </div>
+                    <a href="https://wa.me/521234567890?text=Hola,%20quiero%20reservar%20el%20corte:%20Textured%20French%20Crop" target="_blank" class="card-btn">
+                        <i class="fab fa-whatsapp"></i> Reservar Este Corte
+                    </a>
+                </div>
+            </div>
+
+            <!-- TARJETA 3 -->
+            <div class="style-card">
+                <div class="card-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=600&q=80" alt="Pompadour" class="card-img">
+                    <span class="style-badge">CLÁSICO VIP</span>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Pompadour Contemporáneo</h3>
+                    <p class="card-text">Elegancia clásica con volumen alto y contornos definidos. Perfecto para caballeros con estilo imponente.</p>
+                    <div class="card-details">
+                        <span class="detail-tag"><i class="far fa-clock"></i> 50 min</span>
+                        <span class="detail-tag"><i class="fas fa-check-circle"></i> Peinado final</span>
+                    </div>
+                    <a href="https://wa.me/521234567890?text=Hola,%20quiero%20reservar%20el%20corte:%20Pompadour%20Contemporáneo" target="_blank" class="card-btn">
+                        <i class="fab fa-whatsapp"></i> Reservar Este Corte
+                    </a>
+                </div>
+            </div>
+
+            <!-- TARJETA 4 -->
+            <div class="style-card">
+                <div class="card-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=600&q=80" alt="Modern Mullet" class="card-img">
+                    <span class="style-badge accent">TENDENCIA</span>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Modern Mullet & Taper</h3>
+                    <p class="card-text">Estilo vanguardista con Taper Fade en patillas y nuca, manteniendo soltura en la parte posterior.</p>
+                    <div class="card-details">
+                        <span class="detail-tag"><i class="far fa-clock"></i> 45 min</span>
+                        <span class="detail-tag"><i class="fas fa-check-circle"></i> Perfilado a navaja</span>
+                    </div>
+                    <a href="https://wa.me/521234567890?text=Hola,%20quiero%20reservar%20el%20corte:%20Modern%20Mullet" target="_blank" class="card-btn">
+                        <i class="fab fa-whatsapp"></i> Reservar Este Corte
+                    </a>
+                </div>
+            </div>
+
+            <!-- TARJETA 5 -->
+            <div class="style-card">
+                <div class="card-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1517832606299-7ae9b720a186?auto=format&fit=crop&w=600&q=80" alt="Barba Ritual" class="card-img">
+                    <span class="style-badge">SPA MASCULINO</span>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Barba Ritual Hot Towel</h3>
+                    <p class="card-text">Diseño de barba con toalla caliente, aceites esenciales y perfilado con navaja clásica.</p>
+                    <div class="card-details">
+                        <span class="detail-tag"><i class="far fa-clock"></i> 35 min</span>
+                        <span class="detail-tag"><i class="fas fa-check-circle"></i> Hidratación</span>
+                    </div>
+                    <a href="https://wa.me/521234567890?text=Hola,%20quiero%20reservar%20el%20servicio:%20Barba%20Ritual" target="_blank" class="card-btn">
+                        <i class="fab fa-whatsapp"></i> Reservar Este Servicio
+                    </a>
+                </div>
+            </div>
+
+            <!-- TARJETA 6 -->
+            <div class="style-card">
+                <div class="card-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80" alt="Combo VIP" class="card-img">
+                    <span class="style-badge">COMPLETO</span>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Combo Full Black VIP</h3>
+                    <p class="card-text">Corte personalizado + Ritual de Barba + Marcado a navaja + Lavado relajante con masaje capilar.</p>
+                    <div class="card-details">
+                        <span class="detail-tag"><i class="far fa-clock"></i> 75 min</span>
+                        <span class="detail-tag"><i class="fas fa-check-circle"></i> Experiencia completa</span>
+                    </div>
+                    <a href="https://wa.me/521234567890?text=Hola,%20quiero%20reservar%20el%20Combo%20Full%20Black%20VIP" target="_blank" class="card-btn">
+                        <i class="fab fa-whatsapp"></i> Reservar Este Combo
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PREGUNTAS FRECUENTES -->
+    <section id="faq" class="faq-section">
+        <div class="section-header">
+            <span class="sub-title">DUDAS FRECUENTES</span>
+            <h2 class="main-title">PREGUNTAS <span class="text-gradient">FRECUENTES</span></h2>
+        </div>
+
+        <div class="faq-container">
+            <details class="faq-item">
+                <summary class="faq-question">
+                    ¿Cómo hago para agendar una cita?
+                    <span class="faq-icon">+</span>
+                </summary>
+                <div class="faq-answer">
+                    <p>¡Es súper sencillo! Haz clic en cualquiera de los botones de WhatsApp para escribirnos directamente con el estilo que te interesa y agendar tu horario en segundos.</p>
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary class="faq-question">
+                    ¿Necesito saber exactamente qué corte quiero antes de ir?
+                    <span class="faq-icon">+</span>
+                </summary>
+                <div class="faq-answer">
+                    <p>No. En tu cita realizamos una breve asesoría de visajismo según la forma de tu rostro y tipo de cabello para recomendarte el mejor estilo.</p>
+                </div>
+            </details>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <div class="logo">
+                    <span class="logo-gold">LEGENDARY</span><span class="logo-white">CUTS</span>
+                </div>
+                <p>Estudio de barbería enfocado en la precisión y estilo del caballero moderno.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Horarios</h4>
+                <p>Lun - Sáb: 9:00 AM - 8:00 PM</p>
+                <p>Dom: 10:00 AM - 3:00 PM</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BOTÓN FLOTANTE WHATSAPP -->
+    <a href="https://wa.me/521234567890?text=Hola!%20Deseo%20reservar%20un%20corte" class="whatsapp-float" target="_blank" aria-label="Contacto WhatsApp">
+        <div class="pulse-ring"></div>
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
 </body>
 </html>
